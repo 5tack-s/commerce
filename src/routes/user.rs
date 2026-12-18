@@ -170,6 +170,7 @@ pub async fn create_user(
         email: Set(email),
         username: Set(username),
         password: Set(hash),
+        admin: Set(false),
         ..Default::default()
     };
 
